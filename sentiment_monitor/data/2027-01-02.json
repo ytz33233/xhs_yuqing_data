@@ -1,12 +1,12 @@
 {
   "reportDate": "2027-01-02",
-  "generatedAt": "2027-01-02 13:44",
+  "generatedAt": "2027-01-02 13:47",
   "summary": {
     "total": 108,
     "negativeCount": 0,
     "negativePct": 0,
-    "positiveCount": 2,
-    "neutralCount": 106,
+    "positiveCount": 0,
+    "neutralCount": 108,
     "channelCount": 1,
     "highRiskCount": 0
   },
@@ -18,9 +18,9 @@
     "official": 0
   },
   "bySentiment": {
-    "positive": 2,
+    "positive": 0,
     "negative": 0,
-    "neutral": 106
+    "neutral": 108
   },
   "byRisk": {
     "high": 0,
@@ -28,9 +28,9 @@
     "low": 108
   },
   "byProduct": {
-    "i豆活动": 33,
+    "i豆活动": 32,
     "升金有礼": 9,
-    "其他": 63,
+    "其他": 64,
     "积分兑换": 1,
     "工行商城": 1,
     "新动有礼": 1
@@ -75,15 +75,15 @@
   "hotKeywords": [
     {
       "word": "i豆",
-      "count": 33
+      "count": 32
     },
     {
       "word": "工银",
-      "count": 13
+      "count": 14
     },
     {
       "word": "升金有礼",
-      "count": 10
+      "count": 9
     },
     {
       "word": "商城",
@@ -95,7 +95,7 @@
     },
     {
       "word": "资产提升",
-      "count": 4
+      "count": 3
     },
     {
       "word": "薅羊毛",
@@ -113,29 +113,6 @@
   "records": [
     {
       "id": "20270102-01",
-      "date": "2026-12-17",
-      "publishTime": "2026-12-17",
-      "source": "小红书",
-      "sourceType": "social",
-      "sentiment": "neutral",
-      "riskLevel": "medium",
-      "title": "12月工行升金有礼60块钱i豆达标了",
-      "content": "12月工行升金有礼60块钱i豆达标了",
-      "url": "https://www.xiaohongshu.com/explore/6b23a92600000000250380f7",
-      "author": "永恒的红月",
-      "status": "已发布",
-      "amount": "-",
-      "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:36:52.796747",
-      "engagement": {
-        "likes": "11",
-        "comments": "21",
-        "collects": "10",
-        "shares": "2"
-      }
-    },
-    {
-      "id": "20270102-02",
       "date": "2027-01-01",
       "publishTime": "2027-01-01",
       "source": "小红书",
@@ -149,7 +126,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:36:52.796556",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "648",
         "comments": "621",
@@ -158,7 +135,7 @@
       }
     },
     {
-      "id": "20270102-03",
+      "id": "20270102-02",
       "date": "2026-12-07",
       "publishTime": "2026-12-07",
       "source": "小红书",
@@ -172,7 +149,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "升金有礼",
-      "fetchTime": "2027-01-02T13:36:16.492667",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "577",
         "comments": "184",
@@ -181,7 +158,7 @@
       }
     },
     {
-      "id": "20270102-04",
+      "id": "20270102-03",
       "date": "2026-12-01",
       "publishTime": "2026-12-01",
       "source": "小红书",
@@ -195,7 +172,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "升金有礼",
-      "fetchTime": "2027-01-02T13:36:16.492653",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "459",
         "comments": "279",
@@ -204,7 +181,7 @@
       }
     },
     {
-      "id": "20270102-05",
+      "id": "20270102-04",
       "date": "2026-12-25",
       "publishTime": "2026-12-25",
       "source": "小红书",
@@ -218,7 +195,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:36:52.796779",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "25",
         "comments": "860",
@@ -227,7 +204,7 @@
       }
     },
     {
-      "id": "20270102-06",
+      "id": "20270102-05",
       "date": "2026-12-17",
       "publishTime": "2026-12-17",
       "source": "小红书",
@@ -241,7 +218,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:37:36.563229",
+      "fetchTime": "2027-01-02T13:40:08.263624",
       "engagement": {
         "likes": "84",
         "comments": "263",
@@ -250,7 +227,7 @@
       }
     },
     {
-      "id": "20270102-07",
+      "id": "20270102-06",
       "date": "2026-12-27",
       "publishTime": "2026-12-27",
       "source": "小红书",
@@ -264,7 +241,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:40:17.207675",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "21",
         "comments": "362",
@@ -273,7 +250,7 @@
       }
     },
     {
-      "id": "20270102-08",
+      "id": "20270102-07",
       "date": "2027-01-01",
       "publishTime": "2027-01-01",
       "source": "小红书",
@@ -287,7 +264,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:36:52.796608",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "82",
         "comments": "126",
@@ -296,7 +273,7 @@
       }
     },
     {
-      "id": "20270102-09",
+      "id": "20270102-08",
       "date": "2026-10-24",
       "publishTime": "2026-10-24",
       "source": "小红书",
@@ -310,7 +287,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:41:32.108903",
+      "fetchTime": "2027-01-02T13:44:24.125270",
       "engagement": {
         "likes": "119",
         "comments": "23",
@@ -319,7 +296,7 @@
       }
     },
     {
-      "id": "20270102-10",
+      "id": "20270102-09",
       "date": "2025-11-15",
       "publishTime": "2025-11-15",
       "source": "小红书",
@@ -333,7 +310,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆乐园",
-      "fetchTime": "2027-01-02T13:39:24.628474",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "1",
         "comments": "293",
@@ -342,7 +319,7 @@
       }
     },
     {
-      "id": "20270102-11",
+      "id": "20270102-10",
       "date": "2026-11-22",
       "publishTime": "2026-11-22",
       "source": "小红书",
@@ -356,7 +333,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:32.109043",
+      "fetchTime": "2027-01-02T13:44:24.125270",
       "engagement": {
         "likes": "97",
         "comments": "109",
@@ -365,7 +342,7 @@
       }
     },
     {
-      "id": "20270102-12",
+      "id": "20270102-11",
       "date": "2026-12-11",
       "publishTime": "2026-12-11",
       "source": "小红书",
@@ -379,12 +356,35 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:36:52.796817",
+      "fetchTime": "2027-01-02T13:40:08.263624",
       "engagement": {
         "likes": "81",
         "comments": "43",
         "collects": "62",
         "shares": "54"
+      }
+    },
+    {
+      "id": "20270102-12",
+      "date": "2026-12-30",
+      "publishTime": "2026-12-30",
+      "source": "小红书",
+      "sourceType": "social",
+      "sentiment": "neutral",
+      "riskLevel": "low",
+      "title": "工银i豆换猫卡和E卡",
+      "content": "工银i豆换猫卡和E卡",
+      "url": "https://www.xiaohongshu.com/explore/6b33e5520000000013008034",
+      "author": "momo",
+      "status": "已发布",
+      "amount": "-",
+      "relatedProduct": "i豆活动",
+      "fetchTime": "2027-01-02T13:40:08.263624",
+      "engagement": {
+        "likes": "6",
+        "comments": "186",
+        "collects": "4",
+        "shares": "1"
       }
     },
     {
@@ -402,7 +402,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:39:24.628361",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "49",
         "comments": "105",
@@ -425,7 +425,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:37:36.563179",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "22",
         "comments": "147",
@@ -448,7 +448,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:40:17.207568",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "14",
         "comments": "118",
@@ -471,7 +471,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "升金有礼",
-      "fetchTime": "2027-01-02T13:36:16.492595",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "25",
         "comments": "32",
@@ -494,7 +494,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:52.796676",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "8",
         "comments": "62",
@@ -517,7 +517,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆乐园",
-      "fetchTime": "2027-01-02T13:39:24.628330",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "2",
         "comments": "67",
@@ -540,7 +540,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "升金有礼",
-      "fetchTime": "2027-01-02T13:36:16.492538",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "10",
         "comments": "38",
@@ -563,7 +563,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:39:24.628490",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "19",
         "comments": "9",
@@ -586,7 +586,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:41:32.109073",
+      "fetchTime": "2027-01-02T13:44:24.125270",
       "engagement": {
         "likes": "14",
         "comments": "24",
@@ -609,7 +609,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "升金有礼",
-      "fetchTime": "2027-01-02T13:36:16.492460",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "9",
         "comments": "31",
@@ -632,7 +632,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆乐园",
-      "fetchTime": "2027-01-02T13:39:24.628348",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "0",
         "comments": "43",
@@ -655,7 +655,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "升金有礼",
-      "fetchTime": "2027-01-02T13:36:16.492639",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "16",
         "comments": "5",
@@ -678,7 +678,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "升金有礼",
-      "fetchTime": "2027-01-02T13:36:16.492767",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "10",
         "comments": "12",
@@ -701,7 +701,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:40:17.207612",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "2",
         "comments": "23",
@@ -724,7 +724,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:38:54.068255",
+      "fetchTime": "2027-01-02T13:41:33.082122",
       "engagement": {
         "likes": "8",
         "comments": "6",
@@ -734,29 +734,6 @@
     },
     {
       "id": "20270102-28",
-      "date": "2026-12-07",
-      "publishTime": "2026-12-07",
-      "source": "小红书",
-      "sourceType": "social",
-      "sentiment": "neutral",
-      "riskLevel": "low",
-      "title": "i豆乐园大雪节气活动",
-      "content": "i豆乐园大雪节气活动",
-      "url": "https://www.xiaohongshu.com/explore/6b15e65f000000000901cc28",
-      "author": "天天攒金记",
-      "status": "已发布",
-      "amount": "-",
-      "relatedProduct": "i豆乐园",
-      "fetchTime": "2027-01-02T13:39:24.628427",
-      "engagement": {
-        "likes": "6",
-        "comments": "3",
-        "collects": "3",
-        "shares": "10"
-      }
-    },
-    {
-      "id": "20270102-29",
       "date": "2027-01-01",
       "publishTime": "2027-01-01",
       "source": "小红书",
@@ -770,7 +747,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆乐园",
-      "fetchTime": "2027-01-02T13:36:52.796624",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "9",
         "comments": "1",
@@ -779,7 +756,7 @@
       }
     },
     {
-      "id": "20270102-30",
+      "id": "20270102-29",
       "date": "2026-12-09",
       "publishTime": "2026-12-09",
       "source": "小红书",
@@ -793,7 +770,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "升金有礼",
-      "fetchTime": "2027-01-02T13:36:16.492789",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "2",
         "comments": "11",
@@ -802,7 +779,7 @@
       }
     },
     {
-      "id": "20270102-31",
+      "id": "20270102-30",
       "date": "2026-12-15",
       "publishTime": "2026-12-15",
       "source": "小红书",
@@ -816,7 +793,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "升金有礼",
-      "fetchTime": "2027-01-02T13:36:16.492777",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "4",
         "comments": "5",
@@ -825,7 +802,7 @@
       }
     },
     {
-      "id": "20270102-32",
+      "id": "20270102-31",
       "date": "2026-12-31",
       "publishTime": "2026-12-31",
       "source": "小红书",
@@ -839,7 +816,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:37:36.563332",
+      "fetchTime": "2027-01-02T13:40:08.263624",
       "engagement": {
         "likes": "0",
         "comments": "11",
@@ -848,7 +825,7 @@
       }
     },
     {
-      "id": "20270102-33",
+      "id": "20270102-32",
       "date": "2027-01-02",
       "publishTime": "2027-01-02",
       "source": "小红书",
@@ -862,7 +839,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:36:52.796587",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "3",
         "comments": "6",
@@ -871,7 +848,7 @@
       }
     },
     {
-      "id": "20270102-34",
+      "id": "20270102-33",
       "date": "2027-01-02",
       "publishTime": "2027-01-02",
       "source": "小红书",
@@ -885,7 +862,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:36:52.796691",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "1",
         "comments": "9",
@@ -894,7 +871,7 @@
       }
     },
     {
-      "id": "20270102-35",
+      "id": "20270102-34",
       "date": "2026-09-28",
       "publishTime": "2026-09-28",
       "source": "小红书",
@@ -908,7 +885,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆乐园",
-      "fetchTime": "2027-01-02T13:39:24.628466",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "1",
         "comments": "9",
@@ -917,7 +894,7 @@
       }
     },
     {
-      "id": "20270102-36",
+      "id": "20270102-35",
       "date": "2026-12-27",
       "publishTime": "2026-12-27",
       "source": "小红书",
@@ -931,10 +908,33 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:40:17.207593",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "0",
         "comments": "10",
+        "collects": "0",
+        "shares": "0"
+      }
+    },
+    {
+      "id": "20270102-36",
+      "date": "2026-11-28",
+      "publishTime": "2026-11-28",
+      "source": "小红书",
+      "sourceType": "social",
+      "sentiment": "neutral",
+      "riskLevel": "medium",
+      "title": "工银i豆商城这三个登机箱哪个好用",
+      "content": "工银i豆商城这三个登机箱哪个好用",
+      "url": "https://www.xiaohongshu.com/explore/6b0a176a000000002b034828",
+      "author": "私密账户",
+      "status": "已发布",
+      "amount": "-",
+      "relatedProduct": "i豆活动",
+      "fetchTime": "2027-01-02T13:43:04.804525",
+      "engagement": {
+        "likes": "3",
+        "comments": "9",
         "collects": "0",
         "shares": "0"
       }
@@ -954,7 +954,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:40:17.207688",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "0",
         "comments": "9",
@@ -977,7 +977,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:40:17.207577",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "1",
         "comments": "0",
@@ -1000,7 +1000,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆乐园",
-      "fetchTime": "2027-01-02T13:39:24.628435",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "2",
         "comments": "2",
@@ -1010,29 +1010,6 @@
     },
     {
       "id": "20270102-40",
-      "date": "2026-12-30",
-      "publishTime": "2026-12-30",
-      "source": "小红书",
-      "sourceType": "social",
-      "sentiment": "neutral",
-      "riskLevel": "low",
-      "title": "年底了，原来工银i豆今年薅了这么多",
-      "content": "年底了，原来工银i豆今年薅了这么多",
-      "url": "https://www.xiaohongshu.com/explore/6b337168000000001b02b581",
-      "author": "珊珊港你知",
-      "status": "已发布",
-      "amount": "-",
-      "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:37:36.563287",
-      "engagement": {
-        "likes": "2",
-        "comments": "0",
-        "collects": "1",
-        "shares": "0"
-      }
-    },
-    {
-      "id": "20270102-41",
       "date": "昨天 23:29",
       "publishTime": "昨天 23:29",
       "source": "小红书",
@@ -1046,12 +1023,35 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:36:52.796801",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "0",
         "comments": "0",
         "collects": "0",
         "shares": "1"
+      }
+    },
+    {
+      "id": "20270102-41",
+      "date": "2027-01-01",
+      "publishTime": "2027-01-01",
+      "source": "小红书",
+      "sourceType": "social",
+      "sentiment": "neutral",
+      "riskLevel": "low",
+      "title": "1.1工行 工银i豆",
+      "content": "1.1工行 工银i豆",
+      "url": "https://www.xiaohongshu.com/explore/6b368a74000000001203dc7b",
+      "author": "芋圆灿阳",
+      "status": "已发布",
+      "amount": "-",
+      "relatedProduct": "i豆活动",
+      "fetchTime": "2027-01-02T13:39:33.039517",
+      "engagement": {
+        "likes": "0",
+        "comments": "0",
+        "collects": "0",
+        "shares": "0"
       }
     },
     {
@@ -1069,7 +1069,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆乐园",
-      "fetchTime": "2027-01-02T13:39:24.628418",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "0",
         "comments": "0",
@@ -1092,7 +1092,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:39:24.628482",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "0",
         "comments": "0",
@@ -1115,7 +1115,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:39:24.628235",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "28",
         "comments": "2",
@@ -1125,29 +1125,6 @@
     },
     {
       "id": "20270102-45",
-      "date": "2026-11-28",
-      "publishTime": "2026-11-28",
-      "source": "小红书",
-      "sourceType": "social",
-      "sentiment": "positive",
-      "riskLevel": "medium",
-      "title": "工银i豆商城这三个登机箱哪个好用",
-      "content": "工银i豆商城这三个登机箱哪个好用",
-      "url": "https://www.xiaohongshu.com/explore/6b0a176a000000002b034828",
-      "author": "私密账户",
-      "status": "已发布",
-      "amount": "-",
-      "relatedProduct": "i豆活动",
-      "fetchTime": "2027-01-02T13:40:17.207653",
-      "engagement": {
-        "likes": "3",
-        "comments": "9",
-        "collects": "0",
-        "shares": "0"
-      }
-    },
-    {
-      "id": "20270102-46",
       "date": "2026-12-09",
       "publishTime": "2026-12-09",
       "source": "小红书",
@@ -1161,12 +1138,35 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "工行商城",
-      "fetchTime": "2027-01-02T13:41:32.108894",
+      "fetchTime": "2027-01-02T13:44:24.125270",
       "engagement": {
         "likes": "88",
         "comments": "124",
         "collects": "66",
         "shares": "12"
+      }
+    },
+    {
+      "id": "20270102-46",
+      "date": "2026-12-11",
+      "publishTime": "2026-12-11",
+      "source": "小红书",
+      "sourceType": "social",
+      "sentiment": "neutral",
+      "riskLevel": "medium",
+      "title": "避雷上海工行升金活动!!!",
+      "content": "避雷上海工行升金活动!!!",
+      "url": "https://www.xiaohongshu.com/explore/6b1ba327000000002503af7e",
+      "author": "好价分享",
+      "status": "已发布",
+      "amount": "-",
+      "relatedProduct": "其他",
+      "fetchTime": "2027-01-02T13:38:46.157774",
+      "engagement": {
+        "likes": "5",
+        "comments": "80",
+        "collects": "3",
+        "shares": "2"
       }
     },
     {
@@ -1184,7 +1184,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:16.492698",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "14",
         "comments": "7",
@@ -1207,7 +1207,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852681",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "43",
         "comments": "4",
@@ -1230,7 +1230,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "工行商城",
-      "fetchTime": "2027-01-02T13:41:32.109050",
+      "fetchTime": "2027-01-02T13:44:24.125270",
       "engagement": {
         "likes": "13",
         "comments": "37",
@@ -1253,7 +1253,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:40:17.207698",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "1",
         "comments": "25",
@@ -1276,7 +1276,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:16.492509",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "2",
         "comments": "33",
@@ -1299,7 +1299,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:16.492553",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "255",
         "comments": "59",
@@ -1322,7 +1322,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068278",
+      "fetchTime": "2027-01-02T13:41:33.082122",
       "engagement": {
         "likes": "49",
         "comments": "0",
@@ -1345,7 +1345,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:02.295878",
+      "fetchTime": "2027-01-02T13:43:56.709609",
       "engagement": {
         "likes": "4",
         "comments": "2",
@@ -1368,7 +1368,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068212",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "6",
         "comments": "0",
@@ -1391,7 +1391,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852650",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "0",
         "comments": "0",
@@ -1414,7 +1414,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068269",
+      "fetchTime": "2027-01-02T13:41:33.082122",
       "engagement": {
         "likes": "107",
         "comments": "95",
@@ -1437,7 +1437,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:40:17.207744",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "11",
         "comments": "185",
@@ -1460,7 +1460,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "新动有礼",
-      "fetchTime": "2027-01-02T13:41:02.295819",
+      "fetchTime": "2027-01-02T13:43:56.709609",
       "engagement": {
         "likes": "45",
         "comments": "78",
@@ -1483,7 +1483,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:16.492709",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "86",
         "comments": "48",
@@ -1506,7 +1506,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:37:36.563219",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "407",
         "comments": "93",
@@ -1529,7 +1529,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:39:24.628406",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "260",
         "comments": "313",
@@ -1552,7 +1552,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:02.295892",
+      "fetchTime": "2027-01-02T13:43:56.709609",
       "engagement": {
         "likes": "297",
         "comments": "143",
@@ -1575,11 +1575,11 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068227",
+      "fetchTime": "2027-01-02T13:41:33.082122",
       "engagement": {
         "likes": "272",
         "comments": "124",
-        "collects": "160",
+        "collects": "161",
         "shares": "260"
       }
     },
@@ -1598,7 +1598,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:02.296020",
+      "fetchTime": "2027-01-02T13:43:56.709609",
       "engagement": {
         "likes": "107",
         "comments": "365",
@@ -1621,7 +1621,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:37:36.563318",
+      "fetchTime": "2027-01-02T13:40:08.263624",
       "engagement": {
         "likes": "181",
         "comments": "172",
@@ -1644,7 +1644,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:52.796736",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "147",
         "comments": "242",
@@ -1667,7 +1667,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852689",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "71",
         "comments": "359",
@@ -1690,7 +1690,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:02.295861",
+      "fetchTime": "2027-01-02T13:43:56.709609",
       "engagement": {
         "likes": "125",
         "comments": "196",
@@ -1713,11 +1713,11 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852625",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "178",
         "comments": "9",
-        "collects": "219",
+        "collects": "220",
         "shares": "46"
       }
     },
@@ -1736,7 +1736,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:40:17.207723",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "192",
         "comments": "34",
@@ -1759,7 +1759,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:39:24.628383",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "119",
         "comments": "22",
@@ -1775,6 +1775,29 @@
       "sourceType": "social",
       "sentiment": "neutral",
       "riskLevel": "low",
+      "title": "工行抽200豆",
+      "content": "工行抽200豆",
+      "url": "https://www.xiaohongshu.com/explore/6b2d42d80000000013006ffc",
+      "author": "小贱",
+      "status": "已发布",
+      "amount": "-",
+      "relatedProduct": "其他",
+      "fetchTime": "2027-01-02T13:42:20.955493",
+      "engagement": {
+        "likes": "88",
+        "comments": "111",
+        "collects": "29",
+        "shares": "67"
+      }
+    },
+    {
+      "id": "20270102-74",
+      "date": "2026-12-25",
+      "publishTime": "2026-12-25",
+      "source": "小红书",
+      "sourceType": "social",
+      "sentiment": "neutral",
+      "riskLevel": "low",
       "title": "工行新年豆报名，1月8日10点起抽",
       "content": "工行新年豆报名，1月8日10点起抽",
       "url": "https://www.xiaohongshu.com/explore/6b2e6a91000000000401998b",
@@ -1782,7 +1805,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068287",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "79",
         "comments": "30",
@@ -1791,7 +1814,30 @@
       }
     },
     {
-      "id": "20270102-74",
+      "id": "20270102-75",
+      "date": "2027-01-01",
+      "publishTime": "2027-01-01",
+      "source": "小红书",
+      "sourceType": "social",
+      "sentiment": "neutral",
+      "riskLevel": "low",
+      "title": "工行3个立减",
+      "content": "工行3个立减",
+      "url": "https://www.xiaohongshu.com/explore/6b36f1ec0000000028012f61",
+      "author": "海洋带你薅羊毛",
+      "status": "已发布",
+      "amount": "-",
+      "relatedProduct": "其他",
+      "fetchTime": "2027-01-02T13:41:33.082122",
+      "engagement": {
+        "likes": "107",
+        "comments": "19",
+        "collects": "100",
+        "shares": "25"
+      }
+    },
+    {
+      "id": "20270102-76",
       "date": "2026-12-11",
       "publishTime": "2026-12-11",
       "source": "小红书",
@@ -1805,7 +1851,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:16.492753",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "40",
         "comments": "81",
@@ -1814,7 +1860,7 @@
       }
     },
     {
-      "id": "20270102-75",
+      "id": "20270102-77",
       "date": "2027-01-02",
       "publishTime": "2027-01-02",
       "source": "小红书",
@@ -1828,16 +1874,16 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068198",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "78",
         "comments": "8",
-        "collects": "91",
+        "collects": "92",
         "shares": "24"
       }
     },
     {
-      "id": "20270102-76",
+      "id": "20270102-78",
       "date": "2026-12-22",
       "publishTime": "2026-12-22",
       "source": "小红书",
@@ -1851,7 +1897,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068386",
+      "fetchTime": "2027-01-02T13:41:33.082122",
       "engagement": {
         "likes": "32",
         "comments": "84",
@@ -1860,7 +1906,30 @@
       }
     },
     {
-      "id": "20270102-77",
+      "id": "20270102-79",
+      "date": "2026-12-25",
+      "publishTime": "2026-12-25",
+      "source": "小红书",
+      "sourceType": "social",
+      "sentiment": "neutral",
+      "riskLevel": "low",
+      "title": "工行真的到账了720妈呀",
+      "content": "工行真的到账了720妈呀",
+      "url": "https://www.xiaohongshu.com/explore/6b2e24be000000000b03a51f",
+      "author": "疯狂攒钱小组",
+      "status": "已发布",
+      "amount": "-",
+      "relatedProduct": "其他",
+      "fetchTime": "2027-01-02T13:43:56.709609",
+      "engagement": {
+        "likes": "37",
+        "comments": "56",
+        "collects": "46",
+        "shares": "23"
+      }
+    },
+    {
+      "id": "20270102-80",
       "date": "2027-01-01",
       "publishTime": "2027-01-01",
       "source": "小红书",
@@ -1874,7 +1943,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068320",
+      "fetchTime": "2027-01-02T13:41:33.082122",
       "engagement": {
         "likes": "74",
         "comments": "31",
@@ -1883,7 +1952,7 @@
       }
     },
     {
-      "id": "20270102-78",
+      "id": "20270102-81",
       "date": "2026-12-07",
       "publishTime": "2026-12-07",
       "source": "小红书",
@@ -1897,7 +1966,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:40:17.207630",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "22",
         "comments": "62",
@@ -1906,7 +1975,7 @@
       }
     },
     {
-      "id": "20270102-79",
+      "id": "20270102-82",
       "date": "2027-01-02",
       "publishTime": "2027-01-02",
       "source": "小红书",
@@ -1920,7 +1989,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:52.796760",
+      "fetchTime": "2027-01-02T13:40:08.263624",
       "engagement": {
         "likes": "43",
         "comments": "48",
@@ -1929,7 +1998,7 @@
       }
     },
     {
-      "id": "20270102-80",
+      "id": "20270102-83",
       "date": "2026-12-23",
       "publishTime": "2026-12-23",
       "source": "小红书",
@@ -1943,7 +2012,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:40:17.207752",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "4",
         "comments": "115",
@@ -1952,7 +2021,7 @@
       }
     },
     {
-      "id": "20270102-81",
+      "id": "20270102-84",
       "date": "2026-12-04",
       "publishTime": "2026-12-04",
       "source": "小红书",
@@ -1966,7 +2035,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:32.108969",
+      "fetchTime": "2027-01-02T13:44:24.125270",
       "engagement": {
         "likes": "43",
         "comments": "26",
@@ -1975,7 +2044,7 @@
       }
     },
     {
-      "id": "20270102-82",
+      "id": "20270102-85",
       "date": "2026-12-12",
       "publishTime": "2026-12-12",
       "source": "小红书",
@@ -1989,7 +2058,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852697",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "17",
         "comments": "53",
@@ -1998,7 +2067,7 @@
       }
     },
     {
-      "id": "20270102-83",
+      "id": "20270102-86",
       "date": "昨天 20:10",
       "publishTime": "昨天 20:10",
       "source": "小红书",
@@ -2012,16 +2081,16 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068296",
+      "fetchTime": "2027-01-02T13:41:33.082122",
       "engagement": {
         "likes": "35",
         "comments": "18",
-        "collects": "28",
+        "collects": "29",
         "shares": "5"
       }
     },
     {
-      "id": "20270102-84",
+      "id": "20270102-87",
       "date": "2026-12-21",
       "publishTime": "2026-12-21",
       "source": "小红书",
@@ -2035,7 +2104,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068394",
+      "fetchTime": "2027-01-02T13:41:33.082122",
       "engagement": {
         "likes": "38",
         "comments": "7",
@@ -2044,7 +2113,7 @@
       }
     },
     {
-      "id": "20270102-85",
+      "id": "20270102-88",
       "date": "2026-10-23",
       "publishTime": "2026-10-23",
       "source": "小红书",
@@ -2058,7 +2127,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:02.295900",
+      "fetchTime": "2027-01-02T13:43:56.709609",
       "engagement": {
         "likes": "22",
         "comments": "32",
@@ -2067,7 +2136,7 @@
       }
     },
     {
-      "id": "20270102-86",
+      "id": "20270102-89",
       "date": "2026-12-27",
       "publishTime": "2026-12-27",
       "source": "小红书",
@@ -2081,7 +2150,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068332",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "23",
         "comments": "13",
@@ -2090,7 +2159,7 @@
       }
     },
     {
-      "id": "20270102-87",
+      "id": "20270102-90",
       "date": "2027-01-02",
       "publishTime": "2027-01-02",
       "source": "小红书",
@@ -2104,7 +2173,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852570",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "21",
         "comments": "24",
@@ -2113,7 +2182,7 @@
       }
     },
     {
-      "id": "20270102-88",
+      "id": "20270102-91",
       "date": "2026-12-27",
       "publishTime": "2026-12-27",
       "source": "小红书",
@@ -2127,7 +2196,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:39:24.628396",
+      "fetchTime": "2027-01-02T13:42:20.955493",
       "engagement": {
         "likes": "14",
         "comments": "31",
@@ -2136,30 +2205,7 @@
       }
     },
     {
-      "id": "20270102-89",
-      "date": "2026-12-12",
-      "publishTime": "2026-12-12",
-      "source": "小红书",
-      "sourceType": "social",
-      "sentiment": "neutral",
-      "riskLevel": "low",
-      "title": "12月工行绿色空间打卡",
-      "content": "12月工行绿色空间打卡",
-      "url": "https://www.xiaohongshu.com/explore/6b1d3a3b000000000d007c1e",
-      "author": "hoyewang",
-      "status": "已发布",
-      "amount": "-",
-      "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:52.796792",
-      "engagement": {
-        "likes": "11",
-        "comments": "7",
-        "collects": "10",
-        "shares": "14"
-      }
-    },
-    {
-      "id": "20270102-90",
+      "id": "20270102-92",
       "date": "2026-01-15",
       "publishTime": "2026-01-15",
       "source": "小红书",
@@ -2173,7 +2219,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:40:17.207731",
+      "fetchTime": "2027-01-02T13:43:04.804525",
       "engagement": {
         "likes": "14",
         "comments": "12",
@@ -2182,7 +2228,7 @@
       }
     },
     {
-      "id": "20270102-91",
+      "id": "20270102-93",
       "date": "2026-12-07",
       "publishTime": "2026-12-07",
       "source": "小红书",
@@ -2196,7 +2242,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852721",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "11",
         "comments": "3",
@@ -2205,7 +2251,7 @@
       }
     },
     {
-      "id": "20270102-92",
+      "id": "20270102-94",
       "date": "2027-01-01",
       "publishTime": "2027-01-01",
       "source": "小红书",
@@ -2219,58 +2265,12 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:52.796706",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
         "likes": "17",
         "comments": "1",
         "collects": "7",
         "shares": "9"
-      }
-    },
-    {
-      "id": "20270102-93",
-      "date": "2027-01-01",
-      "publishTime": "2027-01-01",
-      "source": "小红书",
-      "sourceType": "social",
-      "sentiment": "neutral",
-      "riskLevel": "low",
-      "title": "2027年1月工行资产提升全国活动",
-      "content": "2027年1月工行资产提升全国活动",
-      "url": "https://www.xiaohongshu.com/explore/6b372e1b000000000401c22f",
-      "author": "貌似",
-      "status": "已发布",
-      "amount": "-",
-      "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:16.492617",
-      "engagement": {
-        "likes": "8",
-        "comments": "7",
-        "collects": "4",
-        "shares": "3"
-      }
-    },
-    {
-      "id": "20270102-94",
-      "date": "2026-12-29",
-      "publishTime": "2026-12-29",
-      "source": "小红书",
-      "sourceType": "social",
-      "sentiment": "neutral",
-      "riskLevel": "low",
-      "title": "12.28工行答题 2",
-      "content": "12.28工行答题 2",
-      "url": "https://www.xiaohongshu.com/explore/6b321a49000000001b029c1c",
-      "author": "芋圆灿阳",
-      "status": "已发布",
-      "amount": "-",
-      "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852611",
-      "engagement": {
-        "likes": "11",
-        "comments": "0",
-        "collects": "6",
-        "shares": "3"
       }
     },
     {
@@ -2288,7 +2288,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852672",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "5",
         "comments": "5",
@@ -2298,6 +2298,29 @@
     },
     {
       "id": "20270102-96",
+      "date": "2026-12-29",
+      "publishTime": "2026-12-29",
+      "source": "小红书",
+      "sourceType": "social",
+      "sentiment": "neutral",
+      "riskLevel": "low",
+      "title": "12.28工行答题 2",
+      "content": "12.28工行答题 2",
+      "url": "https://www.xiaohongshu.com/explore/6b321a49000000001b029c1c",
+      "author": "芋圆灿阳",
+      "status": "已发布",
+      "amount": "-",
+      "relatedProduct": "其他",
+      "fetchTime": "2027-01-02T13:40:58.128350",
+      "engagement": {
+        "likes": "11",
+        "comments": "0",
+        "collects": "6",
+        "shares": "3"
+      }
+    },
+    {
+      "id": "20270102-97",
       "date": "2026-12-08",
       "publishTime": "2026-12-08",
       "source": "小红书",
@@ -2311,7 +2334,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852714",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "11",
         "comments": "0",
@@ -2320,7 +2343,7 @@
       }
     },
     {
-      "id": "20270102-97",
+      "id": "20270102-98",
       "date": "2026-12-21",
       "publishTime": "2026-12-21",
       "source": "小红书",
@@ -2334,7 +2357,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:52.796770",
+      "fetchTime": "2027-01-02T13:40:08.263624",
       "engagement": {
         "likes": "6",
         "comments": "1",
@@ -2343,30 +2366,53 @@
       }
     },
     {
-      "id": "20270102-98",
-      "date": "2027-01-02",
-      "publishTime": "2027-01-02",
+      "id": "20270102-99",
+      "date": "2026-12-31",
+      "publishTime": "2026-12-31",
       "source": "小红书",
       "sourceType": "social",
       "sentiment": "neutral",
       "riskLevel": "low",
-      "title": "今儿工行抽18红包🧧",
-      "content": "今儿工行抽18红包🧧",
-      "url": "https://www.xiaohongshu.com/explore/6b37c2bc000000000f032a48",
-      "author": "费雷罗",
+      "title": "工行金钞，自己下单~400~~～",
+      "content": "工行金钞，自己下单~400~~～",
+      "url": "https://www.xiaohongshu.com/explore/6b3488f2000000002a0078b6",
+      "author": "小红薯6B349E43",
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:54.068307",
+      "fetchTime": "2027-01-02T13:39:33.039517",
       "engagement": {
-        "likes": "3",
-        "comments": "6",
-        "collects": "2",
-        "shares": "1"
+        "likes": "2",
+        "comments": "7",
+        "collects": "1",
+        "shares": "0"
       }
     },
     {
-      "id": "20270102-99",
+      "id": "20270102-100",
+      "date": "2026-12-31",
+      "publishTime": "2026-12-31",
+      "source": "小红书",
+      "sourceType": "social",
+      "sentiment": "neutral",
+      "riskLevel": "low",
+      "title": "攒金第1833天，12.31工行如意金更新，跌6元",
+      "content": "攒金第1833天，12.31工行如意金更新，跌6元",
+      "url": "https://www.xiaohongshu.com/explore/6b35ac87000000001003d5d4",
+      "author": "未来攒金日记",
+      "status": "已发布",
+      "amount": "-",
+      "relatedProduct": "其他",
+      "fetchTime": "2027-01-02T13:40:58.128350",
+      "engagement": {
+        "likes": "6",
+        "comments": "2",
+        "collects": "0",
+        "shares": "3"
+      }
+    },
+    {
+      "id": "20270102-101",
       "date": "2026-12-14",
       "publishTime": "2026-12-14",
       "source": "小红书",
@@ -2380,7 +2426,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:37:36.563308",
+      "fetchTime": "2027-01-02T13:40:08.263624",
       "engagement": {
         "likes": "2",
         "comments": "0",
@@ -2389,7 +2435,7 @@
       }
     },
     {
-      "id": "20270102-100",
+      "id": "20270102-102",
       "date": "2026-12-25",
       "publishTime": "2026-12-25",
       "source": "小红书",
@@ -2403,7 +2449,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852660",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "2",
         "comments": "1",
@@ -2412,7 +2458,7 @@
       }
     },
     {
-      "id": "20270102-101",
+      "id": "20270102-103",
       "date": "2027-01-01",
       "publishTime": "2027-01-01",
       "source": "小红书",
@@ -2426,7 +2472,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852769",
+      "fetchTime": "2027-01-02T13:40:58.128350",
       "engagement": {
         "likes": "6",
         "comments": "0",
@@ -2435,7 +2481,7 @@
       }
     },
     {
-      "id": "20270102-102",
+      "id": "20270102-104",
       "date": "2026-12-25",
       "publishTime": "2026-12-25",
       "source": "小红书",
@@ -2449,7 +2495,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:02.295810",
+      "fetchTime": "2027-01-02T13:43:56.709609",
       "engagement": {
         "likes": "1",
         "comments": "2",
@@ -2458,7 +2504,7 @@
       }
     },
     {
-      "id": "20270102-103",
+      "id": "20270102-105",
       "date": "2026-12-09",
       "publishTime": "2026-12-09",
       "source": "小红书",
@@ -2472,7 +2518,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:32.108961",
+      "fetchTime": "2027-01-02T13:44:24.125270",
       "engagement": {
         "likes": "3",
         "comments": "0",
@@ -2481,30 +2527,7 @@
       }
     },
     {
-      "id": "20270102-104",
-      "date": "58分钟前",
-      "publishTime": "58分钟前",
-      "source": "小红书",
-      "sourceType": "social",
-      "sentiment": "neutral",
-      "riskLevel": "low",
-      "title": "工行心愿助力",
-      "content": "工行心愿助力",
-      "url": "https://www.xiaohongshu.com/explore/6b387f8c0000000013007cc7",
-      "author": "tick_tock",
-      "status": "已发布",
-      "amount": "-",
-      "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:38:23.852706",
-      "engagement": {
-        "likes": "0",
-        "comments": "4",
-        "collects": "0",
-        "shares": "0"
-      }
-    },
-    {
-      "id": "20270102-105",
+      "id": "20270102-106",
       "date": "2026-12-29",
       "publishTime": "2026-12-29",
       "source": "小红书",
@@ -2518,7 +2541,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:32.109031",
+      "fetchTime": "2027-01-02T13:44:24.125270",
       "engagement": {
         "likes": "0",
         "comments": "3",
@@ -2527,7 +2550,7 @@
       }
     },
     {
-      "id": "20270102-106",
+      "id": "20270102-107",
       "date": "2026-12-15",
       "publishTime": "2026-12-15",
       "source": "小红书",
@@ -2541,7 +2564,7 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:02.296028",
+      "fetchTime": "2027-01-02T13:43:56.709609",
       "engagement": {
         "likes": "17",
         "comments": "35",
@@ -2550,7 +2573,7 @@
       }
     },
     {
-      "id": "20270102-107",
+      "id": "20270102-108",
       "date": "2026-12-30",
       "publishTime": "2026-12-30",
       "source": "小红书",
@@ -2564,35 +2587,12 @@
       "status": "已发布",
       "amount": "-",
       "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:36:16.492683",
+      "fetchTime": "2027-01-02T13:38:46.157774",
       "engagement": {
         "likes": "5",
         "comments": "7",
         "collects": "2",
         "shares": "6"
-      }
-    },
-    {
-      "id": "20270102-108",
-      "date": "2026-12-25",
-      "publishTime": "2026-12-25",
-      "source": "小红书",
-      "sourceType": "social",
-      "sentiment": "positive",
-      "riskLevel": "low",
-      "title": "工行真的到账了720妈呀",
-      "content": "工行真的到账了720妈呀",
-      "url": "https://www.xiaohongshu.com/explore/6b2e24be000000000b03a51f",
-      "author": "疯狂攒钱小组",
-      "status": "已发布",
-      "amount": "-",
-      "relatedProduct": "其他",
-      "fetchTime": "2027-01-02T13:41:02.295781",
-      "engagement": {
-        "likes": "37",
-        "comments": "56",
-        "collects": "46",
-        "shares": "23"
       }
     }
   ]
